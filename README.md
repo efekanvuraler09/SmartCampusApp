@@ -1,1 +1,1 @@
-🚀 Canlı Siteyi İnceleyin: (smart-campus-app-lac.vercel.app)
+🚀 Canlı Siteyi İnceleyin:(https://smart-campus-app-lac.vercel.app)
